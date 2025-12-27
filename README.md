@@ -1,6 +1,8 @@
 # System Monitor
 Native GTK4 system monitor for Ubuntu/GNOME written in **Rust** 
 
+![System Monitor Screenshot](assets/screenshot.png)
+
 ## Features
 
 - **Real-time monitoring** (1-second updates)
