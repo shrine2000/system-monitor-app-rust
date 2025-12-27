@@ -1,0 +1,26 @@
+# Added by cargo
+# -----------------------
+/target
+
+# Remove Cargo.lock from gitignore if this is an executable, keep it for libraries
+# Since this is a "system-monitor-app", it's likely an executable.
+# However, usually it's better to keep Cargo.lock in the repo for apps.
+# Cargo.lock
+
+# IDEs
+# -----------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+# -----------------------
+.DS_Store
+Thumbs.db
+
+# Backup files
+# -----------------------
+*.bak
+*.old
